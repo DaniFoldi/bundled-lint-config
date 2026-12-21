@@ -27,10 +27,10 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "25.9.3",
+    "@types/node": "25.9.13",
     "esbuild": "0.28.2",
     "some-tsconfig-preset": "3.0.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@stylistic/stylelint-plugin": "^5.2.0",
